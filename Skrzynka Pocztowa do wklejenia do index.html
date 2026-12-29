@@ -1,0 +1,130 @@
+<!-- === SKRZYNKA POCZTOWA (wklej tuż przed </body> w index.html) === -->
+<style>
+#sg-mail-btn {
+  position: fixed; right: 14px; bottom: 84px; z-index: 9998;
+  background: #e11d26; color: #fff; border: 2px solid #fde047;
+  border-radius: 999px; padding: 10px 14px; font: 700 14px system-ui, sans-serif;
+  box-shadow: 0 6px 18px rgba(0,0,0,.35); cursor: pointer;
+}
+#sg-mail-badge {
+  position: absolute; top: -6px; right: -6px; min-width: 20px; height: 20px;
+  padding: 0 5px; border-radius: 999px; background: #fde047; color: #0f172a;
+  font: 800 12px/20px system-ui, sans-serif; text-align: center; display: none;
+}
+#sg-mail-modal {
+  position: fixed; inset: 0; z-index: 9999; background: rgba(15,23,42,.75);
+  display: none; align-items: center; justify-content: center; padding: 16px;
+}
+#sg-mail-box {
+  width: 100%; max-width: 380px; max-height: 80vh; overflow-y: auto;
+  background: #fff; color: #0f172a; border-radius: 16px; padding: 16px;
+  font-family: system-ui, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.5);
+}
+.sg-mail-item {
+  border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px; margin: 8px 0;
+  background: #f8fafc;
+}
+.sg-mail-btn {
+  background: #16a34a; color: #fff; border: 0; border-radius: 8px;
+  padding: 7px 12px; font: 700 13px system-ui, sans-serif; cursor: pointer; margin-top: 6px;
+}
+</style>
+
+<button id="sg-mail-btn" type="button">
+  Poczta <span id="sg-mail-badge">0</span>
+</button>
+
+<div id="sg-mail-modal">
+  <div id="sg-mail-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+      <strong style="font-size:17px;">Skrzynka pocztowa</strong>
+      <button id="sg-mail-close" type="button" style="background:#e2e8f0;border:0;border-radius:8px;padding:4px 10px;font-weight:700;cursor:pointer;">Zamknij</button>
+    </div>
+    <div id="sg-mail-list">Ładowanie...</div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const btn = document.getElementById('sg-mail-btn');
+  const badge = document.getElementById('sg-mail-badge');
+  const modal = document.getElementById('sg-mail-modal');
+  const list = document.getElementById('sg-mail-list');
+  const closeBtn = document.getElementById('sg-mail-close');
+
+  const getBase = () => (typeof GAME_SERVER_URL === 'string' && GAME_SERVER_URL) ? GAME_SERVER_URL.replace(/\/$/, '') : '';
+  const getToken = () => (typeof NET !== 'undefined' && NET.token) ? NET.token : '';
+
+  async function refreshMail() {
+    const tok = getToken();
+    if (!tok) return;
+    try {
+      const res = await fetch(getBase() + '/api/mail', {
+        headers: { Authorization: 'Bearer ' + tok }
+      });
+      const data = await res.json();
+      const items = Array.isArray(data.items) ? data.items : [];
+      if (items.length > 0) {
+        badge.textContent = items.length;
+        badge.style.display = 'inline-block';
+      } else {
+        badge.style.display = 'none';
+      }
+      if (!items.length) {
+        list.innerHTML = '<div style="color:#64748b;font-size:14px;padding:12px 0;">Brak nowych prezentów i wiadomości.</div>';
+        return;
+      }
+      list.replaceChildren(...items.map(m => {
+        const card = document.createElement('div');
+        card.className = 'sg-mail-item';
+        const title = document.createElement('div');
+        title.style.fontWeight = '700';
+        title.textContent = m.title || 'Prezent od twórców!';
+        const msg = document.createElement('div');
+        msg.style.fontSize = '13px';
+        msg.style.marginTop = '4px';
+        msg.textContent = m.message || '';
+        const claim = document.createElement('button');
+        claim.className = 'sg-mail-btn';
+        const rewardParts = [];
+        if (m.dice) rewardParts.push(`+${m.dice} kości`);
+        if (m.cash) rewardParts.push(`+${m.cash} kasy`);
+        claim.textContent = rewardParts.length ? `Odbierz (${rewardParts.join(', ')})` : 'Oznacz jako przeczytane';
+        claim.onclick = async () => {
+          claim.disabled = true;
+          try {
+            const r = await fetch(getBase() + '/api/mail/claim', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + tok },
+              body: JSON.stringify({ id: m.id })
+            });
+            const d = await r.json();
+            if (r.ok && d.claimed) {
+              if (typeof state !== 'undefined') {
+                if (d.claimed.dice) state.dice = (Number(state.dice) || 0) + Number(d.claimed.dice);
+                if (d.claimed.cash) state.cash = (Number(state.cash) || 0) + Number(d.claimed.cash);
+                if (typeof updateHUD === 'function') updateHUD();
+                if (typeof renderHUD === 'function') renderHUD();
+                if (typeof saveGame === 'function') saveGame();
+              }
+              await refreshMail();
+            }
+          } finally {
+            claim.disabled = false;
+          }
+        };
+        card.append(title, msg, claim);
+        return card;
+      }));
+    } catch (_) {}
+  }
+
+  btn.onclick = () => { modal.style.display = 'flex'; refreshMail(); };
+  closeBtn.onclick = () => { modal.style.display = 'none'; };
+  modal.onclick = (e) => { if (e.target === modal) modal.style.display = 'none'; };
+
+  setInterval(refreshMail, 10000);
+  setTimeout(refreshMail, 2000);
+})();
+</script>
+<!-- === KONIEC SKRZYNKI POCZTOWEJ === -->

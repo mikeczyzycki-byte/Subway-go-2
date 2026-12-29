@@ -1,0 +1,4505 @@
+[
+  {
+    "nick": "Gracz1",
+    "boardLvl": 3,
+    "cash": 1500,
+    "cards": 12,
+    "dice": 150,
+    "banned": false,
+    "inbox": [
+      {
+        "id": "m_1798565147413_0_284",
+        "type": "gift",
+        "dice": 50,
+        "cash": 0,
+        "title": "Wiadomość od twórców!",
+        "message": "Prezent od twórców: +50 kości!",
+        "createdAt": "2026-12-29T17:25:47.414Z"
+      },
+      {
+        "id": "m_1798565148533_0_8243",
+        "type": "gift",
+        "dice": 50,
+        "cash": 0,
+        "title": "Wiadomość od twórców!",
+        "message": "Prezent od twórców: +50 kości!",
+        "createdAt": "2026-12-29T17:25:48.533Z"
+      }
+    ]
+  },
+  {
+    "nick": "Gracz2",
+    "boardLvl": 5,
+    "cash": 8400,
+    "cards": 45,
+    "dice": 120,
+    "banned": false,
+    "inbox": [
+      {
+        "id": "m_1798565147414_1_2638",
+        "type": "gift",
+        "dice": 50,
+        "cash": 0,
+        "title": "Wiadomość od twórców!",
+        "message": "Prezent od twórców: +50 kości!",
+        "createdAt": "2026-12-29T17:25:47.414Z"
+      },
+      {
+        "id": "m_1798565148533_1_5644",
+        "type": "gift",
+        "dice": 50,
+        "cash": 0,
+        "title": "Wiadomość od twórców!",
+        "message": "Prezent od twórców: +50 kości!",
+        "createdAt": "2026-12-29T17:25:48.533Z"
+      }
+    ]
+  },
+  {
+    "id": "p_1798562411394",
+    "nick": "Gosc_2461",
+    "password": "5ad4cb71-8b94-4f8d-9df1-1ef97a258eed",
+    "token": "tok_gosc2461_1798562411395",
+    "boardLvl": 1,
+    "cash": 130771,
+    "cards": 7,
+    "dice": 550,
+    "banned": true,
+    "inbox": [
+      {
+        "id": "m_1798565128604_1913",
+        "type": "gift",
+        "dice": 0,
+        "cash": 5000,
+        "title": "Prezent od twórców!",
+        "message": "Otrzymałeś prezent od twórców: +5000 kasy!",
+        "createdAt": "2026-12-29T17:25:28.604Z"
+      },
+      {
+        "id": "m_1798565147415_2_4022",
+        "type": "gift",
+        "dice": 50,
+        "cash": 0,
+        "title": "Wiadomość od twórców!",
+        "message": "Prezent od twórców: +50 kości!",
+        "createdAt": "2026-12-29T17:25:47.415Z"
+      },
+      {
+        "id": "m_1798565148533_2_7608",
+        "type": "gift",
+        "dice": 50,
+        "cash": 0,
+        "title": "Wiadomość od twórców!",
+        "message": "Prezent od twórców: +50 kości!",
+        "createdAt": "2026-12-29T17:25:48.533Z"
+      }
+    ],
+    "save": {
+      "nick": "Gosc_2461",
+      "avatar": "dresiarz",
+      "tokenSkin": "classic",
+      "diceSkin": "ivory",
+      "lvl": 4,
+      "xp": 0,
+      "cash": 125771,
+      "dice": 160,
+      "maxDice": 40,
+      "diceRegenTimer": 892,
+      "coins": 15,
+      "stars": 0,
+      "shields": 3,
+      "multIdx": 3,
+      "mult": 5,
+      "pos": 19,
+      "districtIdx": 0,
+      "buildingLevels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inJail": false,
+      "jailTries": 1,
+      "autoRoll": false,
+      "rolling": false,
+      "cameraZoom": 1.128,
+      "cameraPanX": 66.93911054559024,
+      "cameraPanY": -66.31972097685374,
+      "pickupTiles": [
+        2,
+        8,
+        12,
+        18,
+        22,
+        28,
+        32,
+        37
+      ],
+      "shieldTiles": [
+        24,
+        14,
+        33
+      ],
+      "pickaxeTiles": [
+        6,
+        17,
+        27,
+        9
+      ],
+      "eventScore": 22,
+      "eventMilestoneIdx": 2,
+      "tourneyPts": 170,
+      "tourneyMilestoneIdx": 4,
+      "tourneySecondsLeft": 20666,
+      "freeGiftCooldown": 0,
+      "specialHeistTimer": 1749,
+      "specialHeistActive": false,
+      "x100EventTimer": 0,
+      "parkingTimer": 2049,
+      "streak": 0,
+      "stickers": {
+        "0_0": 1,
+        "0_1": 1,
+        "9_0": 1,
+        "8_3": 1,
+        "2_1": 1,
+        "11_1": 1,
+        "10_3": 1
+      },
+      "completedSets": {},
+      "pendingRewards": [],
+      "albumCompleted": false,
+      "albumPageIdx": 0,
+      "albumSetIdx": 0,
+      "albumFilter": "all",
+      "shopTopSlide": 0,
+      "winsDays": [
+        {
+          "day": 1,
+          "label": "Dzień 1",
+          "bonusCoins": 5,
+          "bonusDice": 15,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d1_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 20 rzutów",
+              "icon": "🎲",
+              "goal": 20,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 20
+            },
+            {
+              "id": "d1_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 3 razy",
+              "icon": "📦",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 1
+            },
+            {
+              "id": "d1_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 8 naklejek",
+              "icon": "🃏",
+              "goal": 8,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 5
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "label": "Dzień 2",
+          "bonusCoins": 6,
+          "bonusDice": 20,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d2_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 25 rzutów",
+              "icon": "🎲",
+              "goal": 25,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 3 razy",
+              "icon": "🏠",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t3",
+              "kind": "skm",
+              "text": "Wygraj 3 akcje SKM",
+              "icon": "🚆",
+              "goal": 3,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "label": "Dzień 3",
+          "bonusCoins": 7,
+          "bonusDice": 25,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d3_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 4 razy",
+              "icon": "📦",
+              "goal": 4,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t2",
+              "kind": "rolls",
+              "text": "Wykonaj 30 rzutów",
+              "icon": "🎲",
+              "goal": 30,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 12 naklejek",
+              "icon": "🃏",
+              "goal": 12,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "label": "Dzień 4",
+          "bonusCoins": 8,
+          "bonusDice": 30,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d4_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 35 rzutów",
+              "icon": "🎲",
+              "goal": 35,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 4 razy",
+              "icon": "🏠",
+              "goal": 4,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t3",
+              "kind": "skm",
+              "text": "Wygraj 4 akcje SKM",
+              "icon": "🚆",
+              "goal": 4,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "label": "Dzień 5",
+          "bonusCoins": 9,
+          "bonusDice": 35,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d5_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 5 razy",
+              "icon": "📦",
+              "goal": 5,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t2",
+              "kind": "stickers",
+              "text": "Zdobądź 15 naklejek",
+              "icon": "🃏",
+              "goal": 15,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 40 rzutów",
+              "icon": "🎲",
+              "goal": 40,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "label": "Dzień 6",
+          "bonusCoins": 10,
+          "bonusDice": 40,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d6_t1",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 5 razy",
+              "icon": "🏠",
+              "goal": 5,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t2",
+              "kind": "skm",
+              "text": "Wygraj 5 akcji SKM",
+              "icon": "🚆",
+              "goal": 5,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 45 rzutów",
+              "icon": "🎲",
+              "goal": 45,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "label": "Dzień 7",
+          "bonusCoins": 15,
+          "bonusDice": 60,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d7_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 50 rzutów",
+              "icon": "🎲",
+              "goal": 50,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 6 razy",
+              "icon": "📦",
+              "goal": 6,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 20 naklejek",
+              "icon": "🃏",
+              "goal": 20,
+              "rewardCoins": 10,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        }
+      ],
+      "winsActiveDay": 1,
+      "winsDaySecondsLeft": 85749,
+      "winsWeekSecondsLeft": 604149,
+      "claimedAchievements": {},
+      "stats": {
+        "rolls": 26,
+        "builds": 0,
+        "heists": 2,
+        "shutdowns": 2,
+        "doubles": 6,
+        "cardsCollected": 7
+      },
+      "dig": {
+        "picks": 11,
+        "levelIdx": 0,
+        "secondsLeft": 85749,
+        "grid": [],
+        "rows": 3,
+        "cols": 3,
+        "levels": [
+          {
+            "rows": 3,
+            "cols": 3,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 20,
+            "rewardCash": 1500,
+            "rewardCoins": 1,
+            "rewardPicks": 1,
+            "rewardLabel": "+20 🎲 +1 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🪙",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 30,
+            "rewardCash": 2500,
+            "rewardCoins": 2,
+            "rewardPicks": 1,
+            "rewardLabel": "+30 🎲 +2 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0.4,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 40,
+            "rewardCash": 4000,
+            "rewardCoins": 2,
+            "rewardPicks": 2,
+            "rewardLabel": "+40 🎲 +2 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🪙",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 4,
+            "doubleRate": 0.2,
+            "moles": 3,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 55,
+            "rewardCash": 6000,
+            "rewardCoins": 3,
+            "rewardPicks": 2,
+            "rewardLabel": "+55 🎲 +3 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.2,
+            "moles": 1,
+            "bombs": 3,
+            "stones": 0,
+            "rewardDice": 120,
+            "rewardCash": 12000,
+            "rewardCoins": 6,
+            "rewardPicks": 6,
+            "rewardPack": 3,
+            "rewardLabel": "DUŻA NAGRODA: +120🎲 • 3★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.25,
+            "moles": 1,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 85,
+            "rewardCash": 12000,
+            "rewardCoins": 4,
+            "rewardPicks": 2,
+            "rewardLabel": "+85 🎲 +4 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 5,
+            "doubleRate": 0.3,
+            "moles": 4,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 100,
+            "rewardCash": 16000,
+            "rewardCoins": 5,
+            "rewardPicks": 3,
+            "rewardLabel": "+100 🎲 +3 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.35,
+            "moles": 2,
+            "bombs": 4,
+            "stones": 5,
+            "rewardDice": 130,
+            "rewardCash": 22000,
+            "rewardCoins": 6,
+            "rewardPicks": 3,
+            "rewardLabel": "+130 🎲 +6 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "👑",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.55,
+            "moles": 2,
+            "bombs": 2,
+            "stones": 8,
+            "rewardDice": 160,
+            "rewardCash": 30000,
+            "rewardCoins": 8,
+            "rewardPicks": 4,
+            "rewardPack": 4,
+            "rewardLabel": "Pakiet 4★ +160 🎲",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.5,
+            "moles": 3,
+            "bombs": 3,
+            "stones": 9,
+            "rewardDice": 700,
+            "rewardCash": 50000,
+            "rewardCoins": 15,
+            "rewardPicks": 5,
+            "rewardPack": 5,
+            "rewardLabel": "NAGRODA GŁÓWNA: 700🎲 • 5★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t5",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          }
+        ]
+      },
+      "heistTargetId": "lp_8",
+      "savedAt": 1798568132830.5,
+      "botData": {
+        "lp_0": {
+          "lv": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 9,
+          "cash": 1879,
+          "pts": 90
+        },
+        "lp_1": {
+          "lv": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sh": 3,
+          "board": 9,
+          "cash": 2971,
+          "pts": 66
+        },
+        "lp_2": {
+          "lv": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 8,
+          "cash": 11201,
+          "pts": 100
+        },
+        "lp_3": {
+          "lv": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sh": 2,
+          "board": 5,
+          "cash": 1534,
+          "pts": 64
+        },
+        "lp_4": {
+          "lv": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sh": 3,
+          "board": 8,
+          "cash": 5842,
+          "pts": 65
+        },
+        "lp_5": {
+          "lv": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "sh": 0,
+          "board": 7,
+          "cash": 10822,
+          "pts": 79
+        },
+        "lp_6": {
+          "lv": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 12,
+          "cash": 1678,
+          "pts": 62
+        },
+        "lp_7": {
+          "lv": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sh": 3,
+          "board": 8,
+          "cash": 6868,
+          "pts": 61
+        },
+        "lp_8": {
+          "lv": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 9,
+          "cash": 7483,
+          "pts": 80
+        },
+        "lp_9": {
+          "lv": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 7,
+          "cash": 2440,
+          "pts": 43
+        },
+        "lp_10": {
+          "lv": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 10,
+          "cash": 2232,
+          "pts": 55
+        },
+        "lp_11": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 2,
+          "board": 6,
+          "cash": 3847,
+          "pts": 100
+        },
+        "lp_12": {
+          "lv": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 10,
+          "cash": 1214,
+          "pts": 71
+        },
+        "lp_13": {
+          "lv": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 8,
+          "cash": 6653,
+          "pts": 60
+        },
+        "lp_14": {
+          "lv": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 7,
+          "cash": 2445,
+          "pts": 89
+        },
+        "lp_15": {
+          "lv": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 7,
+          "cash": 429,
+          "pts": 62
+        },
+        "lp_16": {
+          "lv": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "sh": 3,
+          "board": 6,
+          "cash": 1906,
+          "pts": 55
+        },
+        "lp_17": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 5,
+          "cash": 1030,
+          "pts": 74
+        },
+        "lp_18": {
+          "lv": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 11,
+          "cash": 1456,
+          "pts": 72
+        },
+        "lp_19": {
+          "lv": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 9,
+          "cash": 3982,
+          "pts": 63
+        },
+        "lp_20": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 6,
+          "cash": 501,
+          "pts": 72
+        },
+        "lp_21": {
+          "lv": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 7,
+          "cash": 2017,
+          "pts": 70
+        },
+        "lp_22": {
+          "lv": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 9,
+          "cash": 4908,
+          "pts": 100
+        },
+        "lp_23": {
+          "lv": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 11,
+          "cash": 2790,
+          "pts": 60
+        },
+        "lp_24": {
+          "lv": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 6,
+          "cash": 2058,
+          "pts": 80
+        },
+        "lp_25": {
+          "lv": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 9,
+          "cash": 4932,
+          "pts": 94
+        },
+        "lp_26": {
+          "lv": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 6,
+          "cash": 1659,
+          "pts": 86
+        },
+        "lp_27": {
+          "lv": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 8,
+          "cash": 1069,
+          "pts": 38
+        },
+        "lp_28": {
+          "lv": [
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "sh": 2,
+          "board": 6,
+          "cash": 5544,
+          "pts": 75
+        },
+        "lp_29": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 0,
+          "board": 10,
+          "cash": 3443,
+          "pts": 68
+        }
+      },
+      "eventDay": 20816,
+      "heistLvlStep": 0,
+      "heistMsStep": 0,
+      "dailyLast": 20816,
+      "dailyStreak": 1
+    },
+    "banDays": 3,
+    "bannedUntil": "2027-01-01T17:24:31.975Z"
+  },
+  {
+    "id": "p_1798565177805",
+    "nick": "Gracz FB",
+    "password": "618bf06b-2e3c-4278-8631-cc3eed4594eb",
+    "token": "tok_graczfb_1798565177807",
+    "boardLvl": 1,
+    "cash": 7300,
+    "cards": 2,
+    "dice": 50,
+    "banned": false,
+    "bannedUntil": null,
+    "banDays": 0,
+    "inbox": [],
+    "save": {
+      "nick": "Gracz FB",
+      "avatar": "prezes",
+      "tokenSkin": "classic",
+      "diceSkin": "ivory",
+      "lvl": 1,
+      "xp": 0,
+      "cash": 7300,
+      "dice": 90,
+      "maxDice": 40,
+      "diceRegenTimer": 900,
+      "coins": 15,
+      "stars": 0,
+      "shields": 2,
+      "multIdx": 0,
+      "mult": 1,
+      "pos": 0,
+      "districtIdx": 0,
+      "buildingLevels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inJail": false,
+      "jailTries": 3,
+      "autoRoll": false,
+      "rolling": false,
+      "cameraZoom": 1,
+      "cameraPanX": 11.07421875,
+      "cameraPanY": 16.7578125,
+      "pickupTiles": [
+        2,
+        8,
+        12,
+        18,
+        22,
+        28,
+        32,
+        38
+      ],
+      "shieldTiles": [
+        11,
+        24,
+        34
+      ],
+      "pickaxeTiles": [
+        6,
+        17,
+        27,
+        36
+      ],
+      "eventScore": 2,
+      "eventMilestoneIdx": 0,
+      "tourneyPts": 0,
+      "tourneyMilestoneIdx": 0,
+      "tourneySecondsLeft": 19378,
+      "freeGiftCooldown": 21454,
+      "specialHeistTimer": 2223,
+      "specialHeistActive": false,
+      "x100EventTimer": 0,
+      "parkingTimer": 2523,
+      "streak": 0,
+      "stickers": {
+        "0_0": 1,
+        "0_1": 1
+      },
+      "completedSets": {},
+      "pendingRewards": [],
+      "albumCompleted": false,
+      "albumPageIdx": 0,
+      "albumSetIdx": 0,
+      "albumFilter": "all",
+      "shopTopSlide": 0,
+      "winsDays": [
+        {
+          "day": 1,
+          "label": "Dzień 1",
+          "bonusCoins": 5,
+          "bonusDice": 15,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d1_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 20 rzutów",
+              "icon": "🎲",
+              "goal": 20,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d1_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 3 razy",
+              "icon": "📦",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d1_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 8 naklejek",
+              "icon": "🃏",
+              "goal": 8,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "label": "Dzień 2",
+          "bonusCoins": 6,
+          "bonusDice": 20,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d2_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 25 rzutów",
+              "icon": "🎲",
+              "goal": 25,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 3 razy",
+              "icon": "🏠",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t3",
+              "kind": "skm",
+              "text": "Wygraj 3 akcje SKM",
+              "icon": "🚆",
+              "goal": 3,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "label": "Dzień 3",
+          "bonusCoins": 7,
+          "bonusDice": 25,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d3_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 4 razy",
+              "icon": "📦",
+              "goal": 4,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t2",
+              "kind": "rolls",
+              "text": "Wykonaj 30 rzutów",
+              "icon": "🎲",
+              "goal": 30,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 12 naklejek",
+              "icon": "🃏",
+              "goal": 12,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "label": "Dzień 4",
+          "bonusCoins": 8,
+          "bonusDice": 30,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d4_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 35 rzutów",
+              "icon": "🎲",
+              "goal": 35,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 4 razy",
+              "icon": "🏠",
+              "goal": 4,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t3",
+              "kind": "skm",
+              "text": "Wygraj 4 akcje SKM",
+              "icon": "🚆",
+              "goal": 4,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "label": "Dzień 5",
+          "bonusCoins": 9,
+          "bonusDice": 35,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d5_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 5 razy",
+              "icon": "📦",
+              "goal": 5,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t2",
+              "kind": "stickers",
+              "text": "Zdobądź 15 naklejek",
+              "icon": "🃏",
+              "goal": 15,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 40 rzutów",
+              "icon": "🎲",
+              "goal": 40,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "label": "Dzień 6",
+          "bonusCoins": 10,
+          "bonusDice": 40,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d6_t1",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 5 razy",
+              "icon": "🏠",
+              "goal": 5,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t2",
+              "kind": "skm",
+              "text": "Wygraj 5 akcji SKM",
+              "icon": "🚆",
+              "goal": 5,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 45 rzutów",
+              "icon": "🎲",
+              "goal": 45,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "label": "Dzień 7",
+          "bonusCoins": 15,
+          "bonusDice": 60,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d7_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 50 rzutów",
+              "icon": "🎲",
+              "goal": 50,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 6 razy",
+              "icon": "📦",
+              "goal": 6,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 20 naklejek",
+              "icon": "🃏",
+              "goal": 20,
+              "rewardCoins": 10,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        }
+      ],
+      "winsActiveDay": 1,
+      "winsDaySecondsLeft": 86223,
+      "winsWeekSecondsLeft": 604623,
+      "claimedAchievements": {},
+      "stats": {
+        "rolls": 0,
+        "builds": 0,
+        "heists": 0,
+        "shutdowns": 0,
+        "doubles": 0,
+        "cardsCollected": 2
+      },
+      "dig": {
+        "picks": 5,
+        "levelIdx": 0,
+        "secondsLeft": 86223,
+        "grid": [],
+        "rows": 3,
+        "cols": 3,
+        "levels": [
+          {
+            "rows": 3,
+            "cols": 3,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 20,
+            "rewardCash": 1500,
+            "rewardCoins": 1,
+            "rewardPicks": 1,
+            "rewardLabel": "+20 🎲 +1 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🪙",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 30,
+            "rewardCash": 2500,
+            "rewardCoins": 2,
+            "rewardPicks": 1,
+            "rewardLabel": "+30 🎲 +2 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0.4,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 40,
+            "rewardCash": 4000,
+            "rewardCoins": 2,
+            "rewardPicks": 2,
+            "rewardLabel": "+40 🎲 +2 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🪙",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 4,
+            "doubleRate": 0.2,
+            "moles": 3,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 55,
+            "rewardCash": 6000,
+            "rewardCoins": 3,
+            "rewardPicks": 2,
+            "rewardLabel": "+55 🎲 +3 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.2,
+            "moles": 1,
+            "bombs": 3,
+            "stones": 0,
+            "rewardDice": 120,
+            "rewardCash": 12000,
+            "rewardCoins": 6,
+            "rewardPicks": 6,
+            "rewardPack": 3,
+            "rewardLabel": "DUŻA NAGRODA: +120🎲 • 3★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.25,
+            "moles": 1,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 85,
+            "rewardCash": 12000,
+            "rewardCoins": 4,
+            "rewardPicks": 2,
+            "rewardLabel": "+85 🎲 +4 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 5,
+            "doubleRate": 0.3,
+            "moles": 4,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 100,
+            "rewardCash": 16000,
+            "rewardCoins": 5,
+            "rewardPicks": 3,
+            "rewardLabel": "+100 🎲 +3 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.35,
+            "moles": 2,
+            "bombs": 4,
+            "stones": 5,
+            "rewardDice": 130,
+            "rewardCash": 22000,
+            "rewardCoins": 6,
+            "rewardPicks": 3,
+            "rewardLabel": "+130 🎲 +6 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "👑",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.55,
+            "moles": 2,
+            "bombs": 2,
+            "stones": 8,
+            "rewardDice": 160,
+            "rewardCash": 30000,
+            "rewardCoins": 8,
+            "rewardPicks": 4,
+            "rewardPack": 4,
+            "rewardLabel": "Pakiet 4★ +160 🎲",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.5,
+            "moles": 3,
+            "bombs": 3,
+            "stones": 9,
+            "rewardDice": 700,
+            "rewardCash": 50000,
+            "rewardCoins": 15,
+            "rewardPicks": 5,
+            "rewardPack": 5,
+            "rewardLabel": "NAGRODA GŁÓWNA: 700🎲 • 5★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t5",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          }
+        ]
+      },
+      "heistTargetId": "lp_10",
+      "savedAt": 1798568877085,
+      "botData": {
+        "lp_0": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 1663,
+          "pts": 9
+        },
+        "lp_1": {
+          "lv": [
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 345,
+          "pts": 3
+        },
+        "lp_2": {
+          "lv": [
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 180,
+          "pts": 0
+        },
+        "lp_3": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 270,
+          "pts": 0
+        },
+        "lp_4": {
+          "lv": [
+            2,
+            3,
+            2,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 413,
+          "pts": 4
+        },
+        "lp_5": {
+          "lv": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1308,
+          "pts": 10
+        },
+        "lp_6": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 747,
+          "pts": 0
+        },
+        "lp_7": {
+          "lv": [
+            2,
+            3,
+            2,
+            2,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 877,
+          "pts": 7
+        },
+        "lp_8": {
+          "lv": [
+            3,
+            2,
+            2,
+            1,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 1028,
+          "pts": 0
+        },
+        "lp_9": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1316,
+          "pts": 2
+        },
+        "lp_10": {
+          "lv": [
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 543,
+          "pts": 2
+        },
+        "lp_11": {
+          "lv": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 1561,
+          "pts": 9
+        },
+        "lp_12": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 2,
+          "cash": 1632,
+          "pts": 0
+        },
+        "lp_13": {
+          "lv": [
+            2,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1366,
+          "pts": 12
+        },
+        "lp_14": {
+          "lv": [
+            3,
+            2,
+            2,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 757,
+          "pts": 6
+        },
+        "lp_15": {
+          "lv": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 1416,
+          "pts": 4
+        },
+        "lp_16": {
+          "lv": [
+            2,
+            3,
+            2,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 2155,
+          "pts": 3
+        },
+        "lp_17": {
+          "lv": [
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 179,
+          "pts": 2
+        },
+        "lp_18": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 2,
+          "board": 2,
+          "cash": 1032,
+          "pts": 0
+        },
+        "lp_19": {
+          "lv": [
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 2,
+          "cash": 640,
+          "pts": 0
+        },
+        "lp_20": {
+          "lv": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 1066,
+          "pts": 6
+        },
+        "lp_21": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1772,
+          "pts": 9
+        },
+        "lp_22": {
+          "lv": [
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 586,
+          "pts": 0
+        },
+        "lp_23": {
+          "lv": [
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 771,
+          "pts": 0
+        },
+        "lp_24": {
+          "lv": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 656,
+          "pts": 0
+        },
+        "lp_25": {
+          "lv": [
+            2,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1211,
+          "pts": 0
+        },
+        "lp_26": {
+          "lv": [
+            3,
+            2,
+            2,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 1768,
+          "pts": 0
+        },
+        "lp_27": {
+          "lv": [
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "sh": 3,
+          "board": 2,
+          "cash": 2115,
+          "pts": 13
+        },
+        "lp_28": {
+          "lv": [
+            2,
+            3,
+            1,
+            1,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 2022,
+          "pts": 0
+        },
+        "lp_29": {
+          "lv": [
+            3,
+            3,
+            3,
+            2,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1047,
+          "pts": 0
+        }
+      },
+      "eventDay": 20816,
+      "heistLvlStep": 0,
+      "heistMsStep": 0,
+      "dailyLast": 20816,
+      "dailyStreak": 1
+    }
+  },
+  {
+    "id": "p_1798565211715",
+    "nick": "Gracz_841",
+    "password": "",
+    "token": "tok_1798565211715",
+    "boardLvl": 1,
+    "cash": 2300,
+    "cards": 2,
+    "dice": 50,
+    "banned": false,
+    "bannedUntil": null,
+    "banDays": 0,
+    "inbox": [],
+    "save": {
+      "nick": "Gracz FB",
+      "avatar": "prezes",
+      "tokenSkin": "classic",
+      "diceSkin": "ivory",
+      "lvl": 1,
+      "xp": 0,
+      "cash": 2300,
+      "dice": 65,
+      "maxDice": 40,
+      "diceRegenTimer": 900,
+      "coins": 12,
+      "stars": 0,
+      "shields": 2,
+      "multIdx": 0,
+      "mult": 1,
+      "pos": 0,
+      "districtIdx": 0,
+      "buildingLevels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inJail": false,
+      "jailTries": 3,
+      "autoRoll": false,
+      "rolling": false,
+      "cameraZoom": 1,
+      "cameraPanX": 0,
+      "cameraPanY": 0,
+      "pickupTiles": [
+        2,
+        8,
+        12,
+        18,
+        22,
+        28,
+        32,
+        38
+      ],
+      "shieldTiles": [
+        11,
+        24,
+        34
+      ],
+      "pickaxeTiles": [
+        6,
+        17,
+        27,
+        36
+      ],
+      "eventScore": 2,
+      "eventMilestoneIdx": 0,
+      "tourneyPts": 0,
+      "tourneyMilestoneIdx": 0,
+      "tourneySecondsLeft": 19989,
+      "freeGiftCooldown": 0,
+      "specialHeistTimer": 2364,
+      "specialHeistActive": false,
+      "x100EventTimer": 0,
+      "parkingTimer": 2664,
+      "streak": 0,
+      "stickers": {
+        "0_0": 1,
+        "0_1": 1
+      },
+      "completedSets": {},
+      "pendingRewards": [],
+      "albumCompleted": false,
+      "albumPageIdx": 0,
+      "albumSetIdx": 0,
+      "albumFilter": "all",
+      "shopTopSlide": 0,
+      "winsDays": [
+        {
+          "day": 1,
+          "label": "Dzień 1",
+          "bonusCoins": 5,
+          "bonusDice": 15,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d1_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 20 rzutów",
+              "icon": "🎲",
+              "goal": 20,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d1_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 3 razy",
+              "icon": "📦",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d1_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 8 naklejek",
+              "icon": "🃏",
+              "goal": 8,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "label": "Dzień 2",
+          "bonusCoins": 6,
+          "bonusDice": 20,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d2_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 25 rzutów",
+              "icon": "🎲",
+              "goal": 25,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 3 razy",
+              "icon": "🏠",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t3",
+              "kind": "skm",
+              "text": "Wygraj 3 akcje SKM",
+              "icon": "🚆",
+              "goal": 3,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "label": "Dzień 3",
+          "bonusCoins": 7,
+          "bonusDice": 25,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d3_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 4 razy",
+              "icon": "📦",
+              "goal": 4,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t2",
+              "kind": "rolls",
+              "text": "Wykonaj 30 rzutów",
+              "icon": "🎲",
+              "goal": 30,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 12 naklejek",
+              "icon": "🃏",
+              "goal": 12,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "label": "Dzień 4",
+          "bonusCoins": 8,
+          "bonusDice": 30,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d4_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 35 rzutów",
+              "icon": "🎲",
+              "goal": 35,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 4 razy",
+              "icon": "🏠",
+              "goal": 4,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t3",
+              "kind": "skm",
+              "text": "Wygraj 4 akcje SKM",
+              "icon": "🚆",
+              "goal": 4,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "label": "Dzień 5",
+          "bonusCoins": 9,
+          "bonusDice": 35,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d5_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 5 razy",
+              "icon": "📦",
+              "goal": 5,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t2",
+              "kind": "stickers",
+              "text": "Zdobądź 15 naklejek",
+              "icon": "🃏",
+              "goal": 15,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 40 rzutów",
+              "icon": "🎲",
+              "goal": 40,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "label": "Dzień 6",
+          "bonusCoins": 10,
+          "bonusDice": 40,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d6_t1",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 5 razy",
+              "icon": "🏠",
+              "goal": 5,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t2",
+              "kind": "skm",
+              "text": "Wygraj 5 akcji SKM",
+              "icon": "🚆",
+              "goal": 5,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 45 rzutów",
+              "icon": "🎲",
+              "goal": 45,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "label": "Dzień 7",
+          "bonusCoins": 15,
+          "bonusDice": 60,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d7_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 50 rzutów",
+              "icon": "🎲",
+              "goal": 50,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 6 razy",
+              "icon": "📦",
+              "goal": 6,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 20 naklejek",
+              "icon": "🃏",
+              "goal": 20,
+              "rewardCoins": 10,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        }
+      ],
+      "winsActiveDay": 1,
+      "winsDaySecondsLeft": 86364,
+      "winsWeekSecondsLeft": 604764,
+      "claimedAchievements": {},
+      "stats": {
+        "rolls": 0,
+        "builds": 0,
+        "heists": 0,
+        "shutdowns": 0,
+        "doubles": 0,
+        "cardsCollected": 2
+      },
+      "dig": {
+        "picks": 5,
+        "levelIdx": 0,
+        "secondsLeft": 86364,
+        "grid": [],
+        "rows": 3,
+        "cols": 3,
+        "levels": [
+          {
+            "rows": 3,
+            "cols": 3,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 20,
+            "rewardCash": 1500,
+            "rewardCoins": 1,
+            "rewardPicks": 1,
+            "rewardLabel": "+20 🎲 +1 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🪙",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 30,
+            "rewardCash": 2500,
+            "rewardCoins": 2,
+            "rewardPicks": 1,
+            "rewardLabel": "+30 🎲 +2 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0.4,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 40,
+            "rewardCash": 4000,
+            "rewardCoins": 2,
+            "rewardPicks": 2,
+            "rewardLabel": "+40 🎲 +2 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🪙",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 4,
+            "doubleRate": 0.2,
+            "moles": 3,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 55,
+            "rewardCash": 6000,
+            "rewardCoins": 3,
+            "rewardPicks": 2,
+            "rewardLabel": "+55 🎲 +3 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.2,
+            "moles": 1,
+            "bombs": 3,
+            "stones": 0,
+            "rewardDice": 120,
+            "rewardCash": 12000,
+            "rewardCoins": 6,
+            "rewardPicks": 6,
+            "rewardPack": 3,
+            "rewardLabel": "DUŻA NAGRODA: +120🎲 • 3★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.25,
+            "moles": 1,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 85,
+            "rewardCash": 12000,
+            "rewardCoins": 4,
+            "rewardPicks": 2,
+            "rewardLabel": "+85 🎲 +4 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 5,
+            "doubleRate": 0.3,
+            "moles": 4,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 100,
+            "rewardCash": 16000,
+            "rewardCoins": 5,
+            "rewardPicks": 3,
+            "rewardLabel": "+100 🎲 +3 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.35,
+            "moles": 2,
+            "bombs": 4,
+            "stones": 5,
+            "rewardDice": 130,
+            "rewardCash": 22000,
+            "rewardCoins": 6,
+            "rewardPicks": 3,
+            "rewardLabel": "+130 🎲 +6 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "👑",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.55,
+            "moles": 2,
+            "bombs": 2,
+            "stones": 8,
+            "rewardDice": 160,
+            "rewardCash": 30000,
+            "rewardCoins": 8,
+            "rewardPicks": 4,
+            "rewardPack": 4,
+            "rewardLabel": "Pakiet 4★ +160 🎲",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.5,
+            "moles": 3,
+            "bombs": 3,
+            "stones": 9,
+            "rewardDice": 700,
+            "rewardCash": 50000,
+            "rewardCoins": 15,
+            "rewardPicks": 5,
+            "rewardPack": 5,
+            "rewardLabel": "NAGRODA GŁÓWNA: 700🎲 • 5★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t5",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          }
+        ]
+      },
+      "heistTargetId": "lp_10",
+      "savedAt": 1798568784175.5,
+      "botData": {
+        "lp_0": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 649,
+          "pts": 0
+        },
+        "lp_1": {
+          "lv": [
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 220,
+          "pts": 0
+        },
+        "lp_2": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_3": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_4": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_5": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 391,
+          "pts": 4
+        },
+        "lp_6": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_7": {
+          "lv": [
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_8": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_9": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 420,
+          "pts": 0
+        },
+        "lp_10": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 1034,
+          "pts": 2
+        },
+        "lp_11": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 306,
+          "pts": 0
+        },
+        "lp_12": {
+          "lv": [
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_13": {
+          "lv": [
+            2,
+            3,
+            2,
+            1,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_14": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 1271,
+          "pts": 6
+        },
+        "lp_15": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_16": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 251,
+          "pts": 0
+        },
+        "lp_17": {
+          "lv": [
+            3,
+            2,
+            2,
+            1,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 1113,
+          "pts": 2
+        },
+        "lp_18": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_19": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_20": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_21": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_22": {
+          "lv": [
+            2,
+            3,
+            1,
+            1,
+            1
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 561,
+          "pts": 0
+        },
+        "lp_23": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_24": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 1143,
+          "pts": 0
+        },
+        "lp_25": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 370,
+          "pts": 0
+        },
+        "lp_26": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 630,
+          "pts": 0
+        },
+        "lp_27": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 792,
+          "pts": 6
+        },
+        "lp_28": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        },
+        "lp_29": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 90,
+          "pts": 0
+        }
+      },
+      "eventDay": 20816,
+      "heistLvlStep": 0,
+      "heistMsStep": 0,
+      "dailyLast": 20816,
+      "dailyStreak": 1
+    }
+  },
+  {
+    "id": "p_1798565384540",
+    "nick": "Gosc_9595",
+    "password": "ee30036b-66e5-428d-9e95-76f3152ec52f",
+    "token": "tok_gosc9595_1798565384540",
+    "boardLvl": 1,
+    "cash": 2300,
+    "cards": 2,
+    "dice": 50,
+    "banned": false,
+    "bannedUntil": null,
+    "banDays": 0,
+    "inbox": [],
+    "save": {
+      "nick": "Gosc_9595",
+      "avatar": "dresiarz",
+      "tokenSkin": "classic",
+      "diceSkin": "ivory",
+      "lvl": 1,
+      "xp": 0,
+      "cash": 2300,
+      "dice": 40,
+      "maxDice": 40,
+      "diceRegenTimer": 900,
+      "coins": 12,
+      "stars": 0,
+      "shields": 2,
+      "multIdx": 0,
+      "mult": 1,
+      "pos": 0,
+      "districtIdx": 0,
+      "buildingLevels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inJail": false,
+      "jailTries": 3,
+      "autoRoll": false,
+      "rolling": false,
+      "cameraZoom": 1,
+      "cameraPanX": 0,
+      "cameraPanY": 0,
+      "pickupTiles": [
+        2,
+        8,
+        12,
+        18,
+        22,
+        28,
+        32,
+        38
+      ],
+      "shieldTiles": [
+        11,
+        24,
+        34
+      ],
+      "pickaxeTiles": [
+        6,
+        17,
+        27,
+        36
+      ],
+      "eventScore": 2,
+      "eventMilestoneIdx": 0,
+      "tourneyPts": 0,
+      "tourneyMilestoneIdx": 0,
+      "tourneySecondsLeft": 19813,
+      "freeGiftCooldown": 0,
+      "specialHeistTimer": 2393,
+      "specialHeistActive": false,
+      "x100EventTimer": 0,
+      "parkingTimer": 2693,
+      "streak": 0,
+      "stickers": {
+        "0_0": 1,
+        "0_1": 1
+      },
+      "completedSets": {},
+      "pendingRewards": [],
+      "albumCompleted": false,
+      "albumPageIdx": 0,
+      "albumSetIdx": 0,
+      "albumFilter": "all",
+      "shopTopSlide": 0,
+      "winsDays": [
+        {
+          "day": 1,
+          "label": "Dzień 1",
+          "bonusCoins": 5,
+          "bonusDice": 15,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d1_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 20 rzutów",
+              "icon": "🎲",
+              "goal": 20,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d1_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 3 razy",
+              "icon": "📦",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d1_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 8 naklejek",
+              "icon": "🃏",
+              "goal": 8,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "label": "Dzień 2",
+          "bonusCoins": 6,
+          "bonusDice": 20,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d2_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 25 rzutów",
+              "icon": "🎲",
+              "goal": 25,
+              "rewardCoins": 3,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 3 razy",
+              "icon": "🏠",
+              "goal": 3,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d2_t3",
+              "kind": "skm",
+              "text": "Wygraj 3 akcje SKM",
+              "icon": "🚆",
+              "goal": 3,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "label": "Dzień 3",
+          "bonusCoins": 7,
+          "bonusDice": 25,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d3_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 4 razy",
+              "icon": "📦",
+              "goal": 4,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t2",
+              "kind": "rolls",
+              "text": "Wykonaj 30 rzutów",
+              "icon": "🎲",
+              "goal": 30,
+              "rewardCoins": 4,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d3_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 12 naklejek",
+              "icon": "🃏",
+              "goal": 12,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "label": "Dzień 4",
+          "bonusCoins": 8,
+          "bonusDice": 30,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d4_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 35 rzutów",
+              "icon": "🎲",
+              "goal": 35,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t2",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 4 razy",
+              "icon": "🏠",
+              "goal": 4,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d4_t3",
+              "kind": "skm",
+              "text": "Wygraj 4 akcje SKM",
+              "icon": "🚆",
+              "goal": 4,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "label": "Dzień 5",
+          "bonusCoins": 9,
+          "bonusDice": 35,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d5_t1",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 5 razy",
+              "icon": "📦",
+              "goal": 5,
+              "rewardCoins": 5,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t2",
+              "kind": "stickers",
+              "text": "Zdobądź 15 naklejek",
+              "icon": "🃏",
+              "goal": 15,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d5_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 40 rzutów",
+              "icon": "🎲",
+              "goal": 40,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "label": "Dzień 6",
+          "bonusCoins": 10,
+          "bonusDice": 40,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d6_t1",
+              "kind": "builds",
+              "text": "Rozbuduj budynek 5 razy",
+              "icon": "🏠",
+              "goal": 5,
+              "rewardCoins": 6,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t2",
+              "kind": "skm",
+              "text": "Wygraj 5 akcji SKM",
+              "icon": "🚆",
+              "goal": 5,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d6_t3",
+              "kind": "rolls",
+              "text": "Wykonaj 45 rzutów",
+              "icon": "🎲",
+              "goal": 45,
+              "rewardCoins": 7,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "label": "Dzień 7",
+          "bonusCoins": 15,
+          "bonusDice": 60,
+          "bonusClaimed": false,
+          "tasks": [
+            {
+              "id": "d7_t1",
+              "kind": "rolls",
+              "text": "Wykonaj 50 rzutów",
+              "icon": "🎲",
+              "goal": 50,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t2",
+              "kind": "chest",
+              "text": "Stań na Kasie Blok 6 razy",
+              "icon": "📦",
+              "goal": 6,
+              "rewardCoins": 8,
+              "claimed": false,
+              "progress": 0
+            },
+            {
+              "id": "d7_t3",
+              "kind": "stickers",
+              "text": "Zdobądź 20 naklejek",
+              "icon": "🃏",
+              "goal": 20,
+              "rewardCoins": 10,
+              "claimed": false,
+              "progress": 0
+            }
+          ]
+        }
+      ],
+      "winsActiveDay": 1,
+      "winsDaySecondsLeft": 86393,
+      "winsWeekSecondsLeft": 604793,
+      "claimedAchievements": {},
+      "stats": {
+        "rolls": 0,
+        "builds": 0,
+        "heists": 0,
+        "shutdowns": 0,
+        "doubles": 0,
+        "cardsCollected": 2
+      },
+      "dig": {
+        "picks": 5,
+        "levelIdx": 0,
+        "secondsLeft": 86393,
+        "grid": [],
+        "rows": 3,
+        "cols": 3,
+        "levels": [
+          {
+            "rows": 3,
+            "cols": 3,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 20,
+            "rewardCash": 1500,
+            "rewardCoins": 1,
+            "rewardPicks": 1,
+            "rewardLabel": "+20 🎲 +1 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🪙",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 30,
+            "rewardCash": 2500,
+            "rewardCoins": 2,
+            "rewardPicks": 1,
+            "rewardLabel": "+30 🎲 +2 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 4,
+            "cols": 4,
+            "doubleRate": 0.4,
+            "moles": 0,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 40,
+            "rewardCash": 4000,
+            "rewardCoins": 2,
+            "rewardPicks": 2,
+            "rewardLabel": "+40 🎲 +2 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🪙",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 4,
+            "doubleRate": 0.2,
+            "moles": 3,
+            "bombs": 0,
+            "stones": 0,
+            "rewardDice": 55,
+            "rewardCash": 6000,
+            "rewardCoins": 3,
+            "rewardPicks": 2,
+            "rewardLabel": "+55 🎲 +3 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.2,
+            "moles": 1,
+            "bombs": 3,
+            "stones": 0,
+            "rewardDice": 120,
+            "rewardCash": 12000,
+            "rewardCoins": 6,
+            "rewardPicks": 6,
+            "rewardPack": 3,
+            "rewardLabel": "DUŻA NAGRODA: +120🎲 • 3★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 5,
+            "cols": 5,
+            "doubleRate": 0.25,
+            "moles": 1,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 85,
+            "rewardCash": 12000,
+            "rewardCoins": 4,
+            "rewardPicks": 2,
+            "rewardLabel": "+85 🎲 +4 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 5,
+            "doubleRate": 0.3,
+            "moles": 4,
+            "bombs": 1,
+            "stones": 4,
+            "rewardDice": 100,
+            "rewardCash": 16000,
+            "rewardCoins": 5,
+            "rewardPicks": 3,
+            "rewardLabel": "+100 🎲 +3 ⛏️",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.35,
+            "moles": 2,
+            "bombs": 4,
+            "stones": 5,
+            "rewardDice": 130,
+            "rewardCash": 22000,
+            "rewardCoins": 6,
+            "rewardPicks": 3,
+            "rewardLabel": "+130 🎲 +6 🪙",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏺",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "👑",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.55,
+            "moles": 2,
+            "bombs": 2,
+            "stones": 8,
+            "rewardDice": 160,
+            "rewardCash": 30000,
+            "rewardCoins": 8,
+            "rewardPicks": 4,
+            "rewardPack": 4,
+            "rewardLabel": "Pakiet 4★ +160 🎲",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "💍",
+                "found": false
+              }
+            ]
+          },
+          {
+            "rows": 6,
+            "cols": 6,
+            "doubleRate": 0.5,
+            "moles": 3,
+            "bombs": 3,
+            "stones": 9,
+            "rewardDice": 700,
+            "rewardCash": 50000,
+            "rewardCoins": 15,
+            "rewardPicks": 5,
+            "rewardPack": 5,
+            "rewardLabel": "NAGRODA GŁÓWNA: 700🎲 • 5★",
+            "treasures": [
+              {
+                "id": "t1",
+                "icon": "👑",
+                "found": false
+              },
+              {
+                "id": "t2",
+                "icon": "🏆",
+                "found": false
+              },
+              {
+                "id": "t3",
+                "icon": "💎",
+                "found": false
+              },
+              {
+                "id": "t4",
+                "icon": "🗝️",
+                "found": false
+              },
+              {
+                "id": "t5",
+                "icon": "🏺",
+                "found": false
+              }
+            ]
+          }
+        ]
+      },
+      "heistTargetId": "lp_22",
+      "savedAt": 1798568984324,
+      "botData": {
+        "lp_0": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 353,
+          "pts": 0
+        },
+        "lp_1": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_2": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 2,
+          "cash": 557,
+          "pts": 2
+        },
+        "lp_3": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_4": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_5": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 507,
+          "pts": 0
+        },
+        "lp_6": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_7": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_8": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_9": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_10": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_11": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_12": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 141,
+          "pts": 0
+        },
+        "lp_13": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_14": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_15": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 306,
+          "pts": 0
+        },
+        "lp_16": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_17": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_18": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_19": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_20": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 554,
+          "pts": 0
+        },
+        "lp_21": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_22": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 414,
+          "pts": 0
+        },
+        "lp_23": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 374,
+          "pts": 0
+        },
+        "lp_24": {
+          "lv": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 460,
+          "pts": 0
+        },
+        "lp_25": {
+          "lv": [
+            2,
+            3,
+            2,
+            0,
+            1
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_26": {
+          "lv": [
+            3,
+            1,
+            1,
+            1,
+            2
+          ],
+          "sh": 2,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_27": {
+          "lv": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "sh": 3,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_28": {
+          "lv": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "sh": 0,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        },
+        "lp_29": {
+          "lv": [
+            3,
+            1,
+            2,
+            1,
+            2
+          ],
+          "sh": 1,
+          "board": 1,
+          "cash": 0,
+          "pts": 0
+        }
+      },
+      "eventDay": 20816,
+      "heistLvlStep": 0,
+      "heistMsStep": 0
+    }
+  }
+]

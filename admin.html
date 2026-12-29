@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subway GO – panel administratora</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#0f172a;padding:12px}
+h1{color:#fde047;font-size:20px}section{background:#fff;border-radius:14px;padding:12px;margin-bottom:12px}
+h2{font-size:15px;margin:0 0 8px}input,select,button{font:inherit;padding:7px;border-radius:8px;border:1px solid #94a3b8;margin:2px 0;box-sizing:border-box}
+input,select{width:100%}button{background:#e11d26;color:#fff;border:0;font-weight:700}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}.item{border-top:1px solid #e2e8f0;padding:6px 0;font-size:13px}
+#msg{color:#86efac;min-height:20px}
+</style>
+</head>
+<body>
+<h1>Subway GO – panel administratora</h1><div id="msg"></div>
+<section><h2>Serwer</h2><input id="url" value="http://localhost:3000" placeholder="https://twoj-serwer.pl"><input id="key" type="password" value="moje-tajne-haslo-123" placeholder="ADMIN_KEY"><button id="load">Połącz</button></section>
+<section><h2>Wydarzenia błyskawiczne</h2><div id="events"></div>
+<div class="row">
+<select id="type"><option value="high_roller">High Roller</option><option value="mega_heist">Mega Heist (mnożnik)</option><option value="builder_bash">Builder's Bash (% zniżki)</option><option value="token_boost">Token Boost (mnożnik)</option></select>
+<input id="value" type="number" value="2" min="1" max="90" aria-label="Siła bonusu">
+<input id="start" type="datetime-local" aria-label="Początek"><input id="end" type="datetime-local" aria-label="Koniec">
+</div><button id="add">Dodaj wydarzenie</button></section>
+<section><h2>Codzienne nagrody (7 dni, kości)</h2><div class="row" id="daily"></div></section>
+<section><h2>Ogłoszenie w grze</h2><input id="message" maxlength="140"></section>
+<section><button id="save">Zapisz na serwerze</button> <button id="file">Pobierz JSON</button></section>
+<section><h2>Prezent / wiadomość dla wszystkich</h2>
+<div class="row">
+<input id="bcDice" type="number" min="0" value="50" placeholder="Kości">
+<input id="bcCash" type="number" min="0" value="0" placeholder="Kasa">
+</div>
+<input id="bcMsg" placeholder="Np. Dzięki za grę! Oto prezent od twórców">
+<button id="bcSend">Wyślij wszystkim</button>
+</section>
+<section><h2>Gracze</h2><div id="players">Połącz się, aby zobaczyć listę.</div></section>
+<script>
+const $ = (id) => document.getElementById(id);
+let config = { flash: [], daily: [25, 35, 50, 60, 75, 100, 200], message: '' };
+const say = (text) => { $('msg').textContent = text; };
+
+// Wczytaj zapisane dane logowania z przeglądarki lub użyj domyślnych
+const DEFAULT_URL = 'http://localhost:3000';
+const DEFAULT_KEY = 'moje-tajne-haslo-123';
+$('url').value = localStorage.getItem('subway_admin_url') || DEFAULT_URL;
+$('key').value = localStorage.getItem('subway_admin_key') || DEFAULT_KEY;
+
+async function api(path, body) {
+    const res = await fetch($('url').value.trim().replace(/\/$/, '') + path, {
+        method: body ? 'POST' : 'GET',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + $('key').value },
+        body: body ? JSON.stringify(body) : undefined
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || res.status);
+    return data;
+}
+
+function el(tag, text, onclick) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (onclick) node.onclick = onclick;
+    return node;
+}
+
+function render() {
+    $('events').replaceChildren(...config.flash.map((f, i) => {
+        const row = el('div', `${f.type} (${f.value}) od ${new Date(f.start).toLocaleString('pl-PL')} do ${new Date(f.end).toLocaleString('pl-PL')} `);
+        row.className = 'item';
+        row.append(el('button', 'Usuń', () => { config.flash.splice(i, 1); render(); }));
+        return row;
+    }));
+    $('daily').replaceChildren(...config.daily.map((n, i) => {
+        const input = document.createElement('input');
+        input.type = 'number'; input.min = 0; input.value = n;
+        input.setAttribute('aria-label', 'Dzień ' + (i + 1));
+        input.oninput = () => { config.daily[i] = Number(input.value) || 0; };
+        return input;
+    }));
+    $('message').value = config.message;
+}
+
+async function players() {
+    const data = await api('/api/admin/players');
+    $('players').replaceChildren(...data.players.map(p => {
+        const banInfo = p.banned
+            ? (p.bannedUntil ? ` · ZAWIESZONY do ${new Date(p.bannedUntil).toLocaleString('pl-PL')}` : ' · ZABLOKOWANY')
+            : '';
+        const row = el('div', `${p.nick} · plansza ${p.boardLvl} · kości ${p.dice ?? 0} · kasa ${p.cash} · karty ${p.cards}/108${banInfo} `);
+        row.className = 'item';
+        const act = (path, body, done) => api(path, body).then(() => { say(done); return players(); }).catch(e => say(e.message));
+        row.append(
+            el('button', 'Daj kości', () => { const dice = Number(prompt('Ile kości?', '100')); if (dice > 0) act('/api/admin/gift', { nick: p.nick, dice }, 'Prezent (kości) wysłany'); }),
+            el('button', 'Daj kasę', () => { const cash = Number(prompt('Ile kasy?', '5000')); if (cash > 0) act('/api/admin/gift', { nick: p.nick, cash }, 'Prezent (kasa) wysłany'); }),
+            el('button', 'Wiadomość', () => { const message = prompt('Treść wiadomości dla ' + p.nick + ':', 'Otrzymałeś prezent od twórców!'); if (message) act('/api/admin/gift', { nick: p.nick, message }, 'Wiadomość wysłana'); }),
+            el('button', p.banned ? 'Odblokuj' : 'Zablokuj', () => {
+                if (p.banned) {
+                    act('/api/admin/ban', { nick: p.nick, banned: false }, 'Konto odblokowane');
+                } else {
+                    const days = Number(prompt('Na ile dni zawiesić konto gracza ' + p.nick + '?', '3'));
+                    if (days > 0) act('/api/admin/ban', { nick: p.nick, banned: true, days }, `Zawieszono konto na ${days} dni`);
+                }
+            }),
+            el('button', 'Usuń', () => { if (confirm('Na pewno usunąć gracza ' + p.nick + '?')) act('/api/admin/delete', { nick: p.nick }, 'Usunięto gracza'); })
+        );
+        return row;
+    }));
+}
+
+async function connect() {
+    try {
+        const urlVal = $('url').value.trim();
+        const keyVal = $('key').value;
+        // Zapisz dane sesji od razu przy próbie połączenia
+        localStorage.setItem('subway_admin_url', urlVal);
+        localStorage.setItem('subway_admin_key', keyVal);
+
+        const data = await api('/api/config');
+        if (data.config) config = { ...config, ...data.config };
+        render();
+        await players();
+        say('Połączono (sesja zapamiętana)');
+    } catch (e) {
+        say('Błąd połączenia z serwerem: ' + e.message);
+    }
+}
+
+$('load').onclick = connect;
+$('add').onclick = () => {
+    const start = new Date($('start').value), end = new Date($('end').value);
+    if (!(end > start)) return say('Podaj początek i koniec (koniec później niż początek)');
+    config.flash.push({ type: $('type').value, value: Number($('value').value) || 2, start: start.toISOString(), end: end.toISOString() });
+    render();
+};
+$('message').oninput = () => { config.message = $('message').value; };
+$('save').onclick = () => api('/api/admin/config', { config }).then(() => say('Zapisano. Gry pobiorą zmiany w ciągu minuty.')).catch(e => say('Błąd: ' + e.message));
+$('bcSend').onclick = () => {
+    const dice = Number($('bcDice').value) || 0;
+    const cash = Number($('bcCash').value) || 0;
+    const message = $('bcMsg').value.trim();
+    api('/api/admin/broadcast', { dice, cash, message })
+        .then(r => { say(`Wysłano do ${r.count} graczy!`); return players(); })
+        .catch(e => say('Błąd: ' + e.message));
+};
+$('file').onclick = () => {
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(config, null, 2)], { type: 'application/json' }));
+    link.download = 'liveops.json';
+    link.click();
+};
+
+render();
+// Automatyczne połączenie przy każdym otwarciu lub odświeżeniu strony
+connect();
+</script>
+</body>
+</html>
